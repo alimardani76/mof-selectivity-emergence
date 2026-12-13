@@ -1,0 +1,10 @@
+{
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "fixed_seed": 20260918,
+  "n_estimators": 500,
+  "min_samples_leaf": 3,
+  "max_features": 0.7,
+  "n_fits": 120
+}

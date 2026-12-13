@@ -1,0 +1,25 @@
+{
+  "code_sha256": {
+    "work\\phase1c_corrected_wca_20261114\\scripts\\campaign.py": "1a072685e7ce45a5593ae544883b37f2737aaa0c48bf19a73d6a99bd661c6f6f",
+    "work\\phase1c_corrected_wca_20261114\\scripts\\freeze_preflight.py": "60675499d5c482df35371bbafe05a30d8e188af0dffa6031efb9697ed2787e11",
+    "work\\phase1c_corrected_wca_20261114\\scripts\\precision.py": "4b59ed299a23eff83e41f83d74ac9b646a49ccd279b46b2463047c10d689601a",
+    "work\\phase1c_corrected_wca_20261114\\scripts\\production_worker.py": "688c0db9fee322d6e43ee3742782cbafe33a6f8584b7acd1b389283aab5e6ce8",
+    "work\\phase1c_corrected_wca_20261114\\scripts\\state_io.py": "4d6ab1057841fd9718b2b61a7f31f7bfdcb7622f6a84df87a45923f348117c7d",
+    "work\\phase1c_corrected_wca_20261114\\scripts\\wca_model.py": "7f32df788cc05a02d1e4ae556f7c4634ba2f91eb91d37246673f191bc45854e0"
+  },
+  "concurrency": 4,
+  "estimated_ceiling_raw_weight_GB": 45.696,
+  "estimated_initial_raw_weight_GB": 11.424,
+  "initial_manifest_sha256": "d161199a760de9adc55efa50cece75958975b8789779bc532f4a242ec503cbd1",
+  "kernel_sha256": "7f32df788cc05a02d1e4ae556f7c4634ba2f91eb91d37246673f191bc45854e0",
+  "platform": "Windows-11-10.0.26320-SP0",
+  "population_sha256": "8a0f53ca6ccaf2549aaf617d45cd7519c07a48d61fa84ed9408cd8ba059b8ef5",
+  "preflight_required": true,
+  "proposed_initial_wall_hours": "Approximately3-5h based on Phase1B job timings; hardware/load dependent",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "resource_policy": "Four workers, single scientific-library threads; no algorithmic optimization or shortened budgets",
+  "rules_sha256": "252d40b6453b360b30e0aa5a593310370687bac4335b806216b9ee39de8850a8",
+  "threads_per_worker": 1,
+  "validation_file": "work\\phase1b_wca_integrity_20261114\\validation\\VALIDATION.json",
+  "validation_sha256": "22408ed84aac4a37e37ead0e7bac75f215f9c6a83f3ee2ea5bae41fcd8996734"
+}

@@ -1,0 +1,4 @@
+cohort,n,mean_full_lnS,SE_full_lnS_from_independent_jobs,sample_cov_logKH_CO2_N2,meaning
+original50k,3,4.0135235889115082,0.0432712039075644,0.00084427515205080675,Within-job joint gas estimates; empirical covariance. No cross-state covariance inferred from matching seed labels.
+new50k,6,3.9468192758426279,0.041620782183332865,-0.00042265308219121937,Within-job joint gas estimates; empirical covariance. No cross-state covariance inferred from matching seed labels.
+combined9_50k,9,3.9690540468655877,0.031645167828467616,-0.00031305301580604667,Within-job joint gas estimates; empirical covariance. No cross-state covariance inferred from matching seed labels.

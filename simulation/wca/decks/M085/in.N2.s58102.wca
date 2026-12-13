@@ -1,0 +1,33 @@
+# M085__WCA__N2__s58102
+units real
+atom_style full
+boundary p p p
+read_data N2.data
+pair_style lj/cut 5.0
+pair_modify shift yes
+pair_coeff 1 1 0.105 3.43085096356 3.851
+pair_coeff 1 2 0.0383405790255 2.99475604103 3.3615
+pair_coeff 1 3 0.067970581872 3.00099233206 3.3685
+pair_coeff 1 4 0.0793725393321 3.27449823852 3.6755
+pair_coeff 1 5 0.0893930904111 3.36842548178 3.78092976586
+pair_coeff 2 2 0.014 2.5586611185 2.872
+pair_coeff 2 3 0.024819347292 2.56489740953 2.879
+pair_coeff 2 4 0.0289827534924 2.838403316 3.186
+pair_coeff 2 5 0.0326417414022 2.93233055925 3.29142976586
+pair_coeff 3 3 0.0440000000001 2.57113370055 2.886
+pair_coeff 3 4 0.0513809303148 2.84463960702 3.193
+pair_coeff 3 5 0.0578676225768 2.93856685028 3.29842976586
+pair_coeff 4 4 0.0600000000001 3.11814551349 3.5
+pair_coeff 4 5 0.0675748246158 3.21207275675 3.60542976586
+pair_coeff 5 5 0.0761059486974 3.306 3.71085953171
+neighbor 2.0 bin
+neigh_modify every 1 delay 0 check yes
+molecule guest N2.mol
+fix W all widom 1 500 0 58102 298.0 mol guest
+thermo 100
+thermo_style custom step f_W[1] f_W[2] f_W[3]
+run 2000
+variable mu equal f_W[1]
+variable du equal f_W[2]
+variable vol equal f_W[3]
+print "FINAL job=M085__WCA__N2__s58102 mof=DB0-m15_o11_o30_jea gas=N2 seed=58102 insertions=1000000 mu_ex_kcal_mol=${mu} mean_dU_kcal_mol=${du} insertion_volume_A3=${vol}" screen yes

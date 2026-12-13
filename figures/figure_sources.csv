@@ -1,0 +1,19 @@
+figure,data_source,generation_source
+fig1_interaction_pathway.pdf,data/derived/population.csv,plot_remaining.py
+fig2_mechanism_diversity.pdf,data/derived/population.csv; data/derived/pairs.csv.gz; data/derived/external_screened_pairs_diagnostic.csv,plot_interaction_figures.py
+fig3_geometry_information.pdf,ml/03_ML_OOF.csv; data/v6_reported_phase3_metrics.csv,plot_remaining.py
+fig4_matched_contrast.pdf,data/M085_ELECTROSTATIC_UPDATE.csv; data/raspa_final_gas_rows.csv; data/derived/population.csv; data/source/03_PAIR_RESULTS.csv,figure4/update_figure4.py
+fig5_ranking_consequences.pdf,data/derived/population.csv,plot_interaction_figures.py
+fig6_family_and_shortlist.pdf,data/derived/switching.csv; data/derived/rank_intervals.csv,plot_interaction_figures.py
+figS1_precision_diagnostics.pdf,data/source/01C_PRECISION_AND_CONVERGENCE.csv; data/corrected_wca_238.csv,plot_remaining.py
+figS2_gas_specific_increment.pdf,data/raspa_final_gas_rows.csv,plot_remaining.py
+figS3_family_details.pdf,data/derived/population.csv; data/structural/population_structural.csv,plot_remaining.py
+figS4_shortlist_membership.pdf,data/derived/population.csv,plot_remaining.py
+figS5_interaction_switching.pdf,data/derived/grid.csv; data/derived/switching.csv; data/interaction/04_INTERACTION_NONADDITIVITY.csv,plot_remaining.py
+figS6_structure_metadata.pdf,ml/03_CHARGE_FEATURES.csv; ml/features_targets.csv; data/raspa_final_gas_rows.csv,plot_remaining.py
+figS7_M085_seed_diagnostics.pdf,data/derived/native_runs.csv; data/derived/m085.csv,plot_remaining.py
+figS8_M029_M085_structure.pdf,figures/source/structure/; structures/original_CIFs/,structure/build_composite.py
+figS9_population_chemistry.pdf,data/structural/population_structural.csv; data/structural/structure_groups.csv,plot_structural_figures.py
+figS10_spatial_insertion_fields.pdf,data/structural/spatial_fields.csv; data/structural/spatial_comparisons.csv; simulation/spatial/,plot_structural_figures.py
+figS11_group_heldout_ML.pdf,ml/ml_metrics.csv; ml/ml_oof.csv,plot_structural_figures.py
+TOC_interaction_stages.pdf,figures/source/toc/; data/derived/switching.csv,toc/draw_toc.py

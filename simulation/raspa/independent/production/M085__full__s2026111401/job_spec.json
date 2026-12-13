@@ -1,0 +1,64 @@
+{
+  "engine": "RASPA3",
+  "alias": "M085",
+  "mode": "full",
+  "seed": 2026111401,
+  "stage": "production",
+  "folder": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401",
+  "cycles": 50000,
+  "gases": [
+    "CO2",
+    "N2"
+  ],
+  "command": [
+    "D:\\P01\\runtime\\raspa3\\bin\\raspa3.exe"
+  ],
+  "inputs": [
+    {
+      "file": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401\\force_field.json",
+      "sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+      "source": "evidence\\raspa\\base\\templates\\M085\\full\\force_field.json",
+      "source_sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+      "input_kind": "ORIGINAL_MODEL_OR_STRUCTURE_COPY"
+    },
+    {
+      "file": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401\\DB0-m15_o11_o30_jea_repeat.cif",
+      "sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+      "source": "evidence\\structures\\DB0-m15_o11_o30_jea_repeat.cif",
+      "source_sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+      "input_kind": "ORIGINAL_MODEL_OR_STRUCTURE_COPY"
+    },
+    {
+      "file": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401\\CO2.json",
+      "sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+      "source": "repo\\docs\\model_provenance\\CO2.json",
+      "source_sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+      "input_kind": "ORIGINAL_MODEL_OR_STRUCTURE_COPY"
+    },
+    {
+      "file": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401\\N2.json",
+      "sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+      "source": "repo\\docs\\model_provenance\\N2.json",
+      "source_sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+      "input_kind": "ORIGINAL_MODEL_OR_STRUCTURE_COPY"
+    },
+    {
+      "file": "work\\phase2_m085_20261114\\production\\M085__full__s2026111401\\simulation.json",
+      "sha256": "b6a3c0c8e8c8f390e0a2272686710616611d6b4bfe29f9b39c54bfab082f9130",
+      "source": "evidence\\raspa\\base\\templates\\M085\\full\\simulation_base.json",
+      "source_sha256": "9533a0ebaec39fc090cb51cbc523424e738d22c32515ae687f391f52ea8a1dd0",
+      "input_kind": "RECONSTRUCTED_FROM_ORIGINAL_TEMPLATE_PLUS_NEW_INDEPENDENT_SEED"
+    }
+  ],
+  "runtime_environment": {
+    "LAMMPS_PLUGIN_PATH": "",
+    "PATH": "D:\\P01\\runtime\\raspa3\\bin;C:\\WINDOWS\\System32;C:\\WINDOWS",
+    "TEMP": "D:\\P01\\runtime\\tmp",
+    "TMP": "D:\\P01\\runtime\\tmp",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CONDA_PREFIX": "D:\\P01\\runtime\\raspa3"
+  },
+  "seed_class": "NEW_INDEPENDENT_REPLICATE_NOT_HISTORICAL_REPLAY"
+}

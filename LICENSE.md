@@ -1,0 +1,3 @@
+# Rights and attribution
+
+The ARC–MOF source data and original CIFs retain their original attribution and license terms. The documented parent dataset release (https://doi.org/10.5281/zenodo.13891643) specifies Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Cite Burner et al., https://doi.org/10.1021/acs.chemmater.2c02485. Third-party force fields, engine definitions and libraries remain subject to their respective source terms. No additional blanket relicensing of third-party material is intended. The study authors must approve any separate permissive license for their original code and newly derived data before a formal archival release; until then no additional license grant is asserted here.

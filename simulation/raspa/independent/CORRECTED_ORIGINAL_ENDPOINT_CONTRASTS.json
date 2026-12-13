@@ -1,0 +1,98 @@
+{
+  "frameworks": [
+    {
+      "alias": "M029",
+      "mof_id": "DB0-m15_o100_o150_f0_fsc",
+      "original_lnS_WCA": -0.2013218609595037,
+      "corrected_lnS_WCA": -0.2338605945939956,
+      "corrected_WCA_registered_SE": 0.0006476182101132,
+      "corrected_WCA_CI95_lower": -0.2366470708535749,
+      "corrected_WCA_CI95_upper": -0.2310741183344163,
+      "original_A": 2.8394043990350197,
+      "corrected_A": 2.8719431326695095,
+      "E_unchanged": 0.1406952326393931,
+      "A_SE_independent_components": 0.0024812077172188703,
+      "A_SE_covariance_agnostic_upper_bound": 0.003920631327294954,
+      "E_SE_independent_components": 0.0030697058040615463,
+      "E_SE_covariance_agnostic_upper_bound": 0.005434487520301422,
+      "CO2_full_minus_LJ": 0.16166901484233698,
+      "N2_full_minus_LJ": 0.02097378220294388,
+      "component_log_SE": {
+        "lj_only_CO2": 0.0020727833957564215,
+        "lj_only_N2": 0.0012002297214253322,
+        "full_CO2": 0.0019023592362881296,
+        "full_N2": 0.00025911516683153803
+      },
+      "component_log_SE_max_seed_or_block": {
+        "lj_only_CO2": 0.0020727833957564215,
+        "lj_only_N2": 0.0012002297214253322,
+        "full_CO2": 0.0031468651615482123,
+        "full_N2": 0.0017701127349234195
+      },
+      "A_SE_max_seed_or_block_independent": 0.0024812077172188703,
+      "A_SE_max_seed_or_block_covariance_bound": 0.003920631327294954,
+      "E_SE_max_seed_or_block_independent": 0.004332786843270758,
+      "E_SE_max_seed_or_block_covariance_bound": 0.008189991013653385
+    },
+    {
+      "alias": "M085",
+      "mof_id": "DB0-m15_o11_o30_jea",
+      "original_lnS_WCA": -0.1981839297833456,
+      "corrected_lnS_WCA": -0.2396041112491526,
+      "corrected_WCA_registered_SE": 0.0007480017089256,
+      "corrected_WCA_CI95_lower": -0.2428225028439188,
+      "corrected_WCA_CI95_upper": -0.2363857196543864,
+      "original_A": 2.21101888325875,
+      "corrected_A": 2.252439064724554,
+      "E_unchanged": 2.0006886354361075,
+      "A_SE_independent_components": 0.0022381303573843383,
+      "A_SE_covariance_agnostic_upper_bound": 0.0035919118140230293,
+      "E_SE_independent_components": 0.04939328810594928,
+      "E_SE_covariance_agnostic_upper_bound": 0.058012769168957604,
+      "CO2_full_minus_LJ": 2.0322076267707203,
+      "N2_full_minus_LJ": 0.03151899133461278,
+      "component_log_SE": {
+        "lj_only_CO2": 0.001872404049191006,
+        "lj_only_N2": 0.0009715060559064233,
+        "full_CO2": 0.04895550442035331,
+        "full_N2": 0.006213354643506864
+      },
+      "component_log_SE_max_seed_or_block": {
+        "lj_only_CO2": 0.003167040074222862,
+        "lj_only_N2": 0.001185646579172761,
+        "full_CO2": 0.061974339008979216,
+        "full_N2": 0.010010523690775442
+      },
+      "A_SE_max_seed_or_block_independent": 0.0034634386379714076,
+      "A_SE_max_seed_or_block_covariance_bound": 0.005100688362321222,
+      "E_SE_max_seed_or_block_independent": 0.0628686343163735,
+      "E_SE_max_seed_or_block_covariance_bound": 0.07633754935315028
+    }
+  ],
+  "contrasts": {
+    "attraction": {
+      "M085_minus_M029": -0.6195040679449555,
+      "SE_independent_components": 0.0033414995485009156,
+      "SE_covariance_agnostic_upper_bound": 0.007512543141317983,
+      "multiplier_ratio": 0.5382112876493893,
+      "uncertainty_note": "SE propagation from actual independent-run summaries, not native +/-; arbitrary-covariance SE bound is sum of component SEs. Not a rigorous rare-tail or 95% coverage guarantee.",
+      "SE_max_seed_or_block_independent": 0.00426049280423987,
+      "SE_max_seed_or_block_covariance_bound": 0.009021319689616177
+    },
+    "electrostatic": {
+      "M085_minus_M029": 1.8599934027967144,
+      "SE_independent_components": 0.04948858457908045,
+      "SE_covariance_agnostic_upper_bound": 0.06344725668925902,
+      "multiplier_ratio": 6.42369439287159,
+      "uncertainty_note": "SE propagation from actual independent-run summaries, not native +/-; arbitrary-covariance SE bound is sum of component SEs. Not a rigorous rare-tail or 95% coverage guarantee.",
+      "SE_max_seed_or_block_independent": 0.0630177611680637,
+      "SE_max_seed_or_block_covariance_bound": 0.08452754036680366
+    },
+    "WCA_difference": {
+      "M085_minus_M029": -0.005743516655156988,
+      "SE_independent_framework_streams": 0.0009894017902883758
+    },
+    "CO2_full_minus_LJ_contrast": 1.8705386119283833,
+    "N2_full_minus_LJ_contrast": 0.010545209131668898
+  }
+}

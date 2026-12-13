@@ -1,0 +1,152 @@
+[
+  {
+    "alias": "M085",
+    "gas": "CO2",
+    "source": "evidence\\spatial\\fields\\M085_CO2_full_0.75A_32768orient\\field.npz",
+    "sha256": "f2dcfe5cbd577e3dd2e942ff67b0e6b9afdeac3aff6daeed11cb146cde65cbeb",
+    "keys": {
+      "fractional_coordinates": [
+        3696,
+        3
+      ],
+      "cartesian_coordinates_A": [
+        3696,
+        3
+      ],
+      "unit_cell_vectors_A": [
+        3,
+        3
+      ],
+      "shape": [
+        3
+      ],
+      "log_weight": [
+        3696
+      ],
+      "weight": [
+        3696
+      ],
+      "relative_density": [
+        3696
+      ],
+      "orientation_relative_se": [
+        3696
+      ]
+    },
+    "stored_cell_mean": 194.57517194642682,
+    "actual_array_mean": 194.57517194642696,
+    "spacing": 0.75,
+    "orientations": 32768,
+    "geometry": [
+      14,
+      22,
+      12
+    ],
+    "interpretation": "Infinite-dilution Henry COM probability field; not finite-pressure occupancy.",
+    "limitation": "Orientation-integrated thermodynamic field; no continuous feasible-orientation path or periodic transport connectivity demonstrated."
+  },
+  {
+    "alias": "M029",
+    "gas": "CO2",
+    "status": "INPUT_MANIFEST_ONLY_FIELD_NOT_LOCALLY_RETAINED",
+    "source": "evidence\\spatial\\fields\\M029_CO2_full_0.75A_32768orient\\input_manifest.json",
+    "sha256": "cc4a6c1cc7eef1e5db0924ef83aaf16f19900fa57fad70466cf058480ab4c07d",
+    "input_manifest": {
+      "mof": "M029",
+      "gas": "CO2",
+      "mode": "full",
+      "orientations": 32768,
+      "requested_spacing_A": 0.75,
+      "shape": [
+        17,
+        18,
+        10
+      ],
+      "provenance": {
+        "mof": "M029",
+        "gas": "CO2",
+        "mode": "full",
+        "temperature_K": 298.0,
+        "replication": [
+          2,
+          2,
+          4
+        ],
+        "cell_rows_A": [
+          [
+            24.450748,
+            0.0,
+            0.0
+          ],
+          [
+            1.6296404347777009e-15,
+            26.614048,
+            0.0
+          ],
+          [
+            4.446322928070283,
+            1.4451739124937785e-15,
+            27.693131307992825
+          ]
+        ],
+        "volume_A3": 18020.844963976688,
+        "cutoff_vdw_A": 12.0,
+        "cutoff_coulomb_A": 12.070780567039094,
+        "framework_atoms": 1088,
+        "files": {
+          "distribution\\ARCMOF_MECH_V1_PC2\\templates\\M029\\full\\force_field.json": "85bf1ba1dafe2b8614665d57ec0258cc9f01640f9d11e734adb44f3633851b91",
+          "distribution\\ARCMOF_MECH_V1_PC2\\templates\\M029\\full\\simulation_base.json": "64779666b4dfe5b2d3648088e854aa772327a91b72ffa47885d684d630341fc6",
+          "distribution\\ARCMOF_MECH_V1_PC2\\shared\\CO2.json": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "distribution\\ARCMOF_MECH_V1_PC2\\templates\\M029\\full\\DB0-m15_o100_o150_f0_fsc_repeat.cif": "783d37c49164f607f5e2ecd12bd69bca63ed71e4ce95072b9db2dbb56e176cd6"
+        }
+      }
+    },
+    "limitation": "Input definition and summary evidence are available; no local M029 native field array was read or assumed. Connectivity and orientation-feasible accessibility NOT_ESTABLISHED."
+  },
+  {
+    "alias": "M085",
+    "gas": "N2",
+    "source": "evidence\\spatial\\fields\\M085_N2_full_0.75A_adaptive\\field.npz",
+    "sha256": "b195d35a85b35c53f0d58b99d19460e48968a31b5a95ab04a958a1e391c16049",
+    "keys": {
+      "fractional_coordinates": [
+        3696,
+        3
+      ],
+      "cartesian_coordinates_A": [
+        3696,
+        3
+      ],
+      "unit_cell_vectors_A": [
+        3,
+        3
+      ],
+      "shape": [
+        3
+      ],
+      "log_weight": [
+        3696
+      ],
+      "relative_density": [
+        3696
+      ],
+      "orientation_relative_se": [
+        3696
+      ],
+      "orientation_count": [
+        3696
+      ]
+    },
+    "stored_cell_mean": 3.9631803054626915,
+    "actual_array_mean": 3.9631803054626915,
+    "spacing": 0.75,
+    "orientations": 16384,
+    "geometry": [
+      14,
+      22,
+      12
+    ],
+    "interpretation": "see metadata",
+    "limitation": "Orientation-integrated thermodynamic field; no continuous feasible-orientation path or periodic transport connectivity demonstrated."
+  }
+]

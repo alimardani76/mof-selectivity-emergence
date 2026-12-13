@@ -1,0 +1,46 @@
+{
+  "SE_definition": "max of between-seed paired delta-method SE, paired500-batch MCSE, paired10k-block MCSE, and paired raw-weight MCSE",
+  "attempts_per_job": 1000000,
+  "batch_size": 500,
+  "chunk_size": 10000,
+  "extension_tiers": [
+    6,
+    9,
+    12
+  ],
+  "extension_trigger": "Either nonpositive pooled B, registered SE>0.10, pooled ESS<1000 in either gas, or stationarity guard failure. Extend both gases by3 seeds only for failing frameworks after whole initial cohort completes.",
+  "fixed_block_size": 10000,
+  "gas_coupling": "Same entropy and chunk draw schedule for both gases; paired within each framework/replicate. Distinct framework/replicate entropy -> separate streams.",
+  "initial_seeds": 3,
+  "maximum_seeds_per_gas": 12,
+  "minimum_pooled_weight_concentration_ESS_per_gas": 1000.0,
+  "no_early_stop": true,
+  "no_sign_agreement_stop": true,
+  "population_uncertainty": "Sampling SE only; no force-field accuracy or inaccessible-pocket validation is inferred.",
+  "primary_SE_lnS_target": 0.1,
+  "rng_algorithm": "NumPy PCG64(SeedSequence([20261114,panel_index,seed_label]))",
+  "seed_labels": [
+    58101,
+    58102,
+    58103,
+    58104,
+    58105,
+    58106,
+    58107,
+    58108,
+    58109,
+    58110,
+    58111,
+    58112
+  ],
+  "sign_interval": "lnS +/- t_0.975(n_seed-1)*registered_SE; sign resolution is reported, not an acceptance/extension requirement",
+  "stationarity_checks": [
+    "CO2 first-half versus second-half mean B",
+    "N2 first-half versus second-half mean B",
+    "paired lnS first-half versus second-half"
+  ],
+  "stationarity_definition": "Disjoint halves; within-half paired10k blocks; abs(shift)<=4.5*SE(shift). Zero variance requires exact zero shift.",
+  "stationarity_guard_z": 4.5,
+  "temperature_K": 298.0,
+  "version": "P01_PHASE1C_FROZEN_V1"
+}

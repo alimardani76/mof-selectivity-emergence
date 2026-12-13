@@ -1,0 +1,56 @@
+{
+  "purpose": "Retrospective saved-data geometry-pair rule sensitivity and framework-row resampling; not new microscopic simulation/ML, independent chemical validation or rare-tail certification.",
+  "source_sha256": {
+    "corrected_wca_238.csv": "728c320511be4e9873f07f4b4d222347e1d8ba8a5cb7130b5effdb6a240e62d7",
+    "mechanism_238_authoritative.csv": "f317eef220e6f8757be6aa8d6e4ec29b9bf90e0eeaad8d86009a265b65b1b149"
+  },
+  "geometry_fields": [
+    "geom_df",
+    "geom_di",
+    "geom_dif",
+    "geom_density",
+    "geom_asa",
+    "geom_avaf",
+    "geom_navaf",
+    "geom_poavaf",
+    "geom_npoavaf"
+  ],
+  "all_pairs": 28203,
+  "retained_pairs": 564,
+  "rule": "population z-scores (ddof=0), Euclidean distance, first 564 pairs (floor of 2% of 28203) ordered by distance then aliases",
+  "largest_attraction_gap": {
+    "alias_i": "M099",
+    "alias_j": "M136",
+    "standardized_geometry_distance": 0.4629286213924029,
+    "abs_A_gap": 1.3570512102891712,
+    "abs_E_gap": 0.5778429298677548,
+    "abs_final_log_selectivity_gap": 0.7708934247459904
+  },
+  "largest_electrostatic_gap": {
+    "alias_i": "M043",
+    "alias_j": "M085",
+    "standardized_geometry_distance": 0.39536388049010296,
+    "abs_A_gap": 0.5851143341582361,
+    "abs_E_gap": 1.892038546603417,
+    "abs_final_log_selectivity_gap": 1.2953763672029037
+  },
+  "illustrative_pair": {
+    "alias_i": "M029",
+    "alias_j": "M085",
+    "standardized_geometry_distance": 0.25752925524933845,
+    "abs_A_gap": 0.619504067944955,
+    "abs_E_gap": 1.8599934027967162,
+    "abs_final_log_selectivity_gap": 1.234745818196605
+  },
+  "bootstrap": {
+    "seed": 20261213,
+    "n": 10000,
+    "observed_rho": -0.09923051896464322,
+    "percentile_95": [
+      -0.22629834470467058,
+      0.03567571280532071
+    ],
+    "median": -0.09969744680714514,
+    "scope": "framework resampling of this concentrated panel; not independent Monte Carlo errors or a random sample of all MOFs"
+  }
+}

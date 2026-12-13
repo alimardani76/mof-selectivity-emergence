@@ -1,0 +1,39 @@
+# M085__WCA__CO2__s58103
+units real
+atom_style full
+boundary p p p
+read_data CO2.data
+pair_style lj/cut 5.0
+pair_modify shift yes
+pair_coeff 1 1 0.105 3.43085096356 3.851
+pair_coeff 1 2 0.0383405790255 2.99475604103 3.3615
+pair_coeff 1 3 0.067970581872 3.00099233206 3.3685
+pair_coeff 1 4 0.0793725393321 3.27449823852 3.6755
+pair_coeff 1 5 0.133700435618 3.22392548178 3.61873399987
+pair_coeff 1 6 0.0790298262226 3.08792548178 3.4660791613
+pair_coeff 2 2 0.014 2.5586611185 2.872
+pair_coeff 2 3 0.024819347292 2.56489740953 2.879
+pair_coeff 2 4 0.0289827534924 2.838403316 3.186
+pair_coeff 2 5 0.0488204963575 2.78783055925 3.12923399987
+pair_coeff 2 6 0.0288576123586 2.65183055925 2.9765791613
+pair_coeff 3 3 0.0440000000001 2.57113370055 2.886
+pair_coeff 3 4 0.0513809303148 2.84463960702 3.193
+pair_coeff 3 5 0.086549489576 2.79406685028 3.13623399987
+pair_coeff 3 6 0.051159078796 2.65806685028 2.9835791613
+pair_coeff 4 4 0.0600000000001 3.11814551349 3.5
+pair_coeff 4 5 0.101068029379 3.06757275675 3.44323399987
+pair_coeff 4 6 0.0597409332405 2.93157275675 3.2905791613
+pair_coeff 5 5 0.170245776042 3.017 3.38646799975
+pair_coeff 5 6 0.100631639931 2.881 3.23381316118
+pair_coeff 6 6 0.0594829850739 2.745 3.08115832261
+neighbor 2.0 bin
+neigh_modify every 1 delay 0 check yes
+molecule guest CO2.mol
+fix W all widom 1 500 0 58103 298.0 mol guest
+thermo 100
+thermo_style custom step f_W[1] f_W[2] f_W[3]
+run 2000
+variable mu equal f_W[1]
+variable du equal f_W[2]
+variable vol equal f_W[3]
+print "FINAL job=M085__WCA__CO2__s58103 mof=DB0-m15_o11_o30_jea gas=CO2 seed=58103 insertions=1000000 mu_ex_kcal_mol=${mu} mean_dU_kcal_mol=${du} insertion_volume_A3=${vol}" screen yes

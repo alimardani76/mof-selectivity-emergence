@@ -1,0 +1,35 @@
+{
+  "SimulationType": "MonteCarlo",
+  "NumberOfCycles": 50000,
+  "NumberOfInitializationCycles": 0,
+  "PrintEvery": 2500,
+  "ForceField": ".",
+  "Systems": [
+    {
+      "Type": "Framework",
+      "Name": "DB0-m15_o11_o30_jea_repeat",
+      "NumberOfUnitCells": [
+        3,
+        2,
+        4
+      ],
+      "ExternalTemperature": 298.0,
+      "ExternalPressure": 100000.0,
+      "ChargeMethod": "Ewald",
+      "UseChargesFrom": "PseudoAtoms"
+    }
+  ],
+  "Components": [
+    {
+      "Name": "CO2",
+      "WidomProbability": 1.0,
+      "CreateNumberOfMolecules": 0
+    },
+    {
+      "Name": "N2",
+      "WidomProbability": 1.0,
+      "CreateNumberOfMolecules": 0
+    }
+  ],
+  "RandomSeed": 2026111406
+}

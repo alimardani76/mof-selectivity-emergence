@@ -1,0 +1,26 @@
+{
+  "framework_alias": "M085",
+  "framework_identifier": "DB0-m15_o11_o30_jea",
+  "cif_sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+  "cif_sites": 54,
+  "rendered_heavy_atom_replicas": 164,
+  "rendered_distance_connections": 173,
+  "state_log_selectivity": {
+    "L00": -0.23960482978551192,
+    "L10": 2.012834953475404,
+    "L01": 0.2189647397760878,
+    "L11": 4.013523588911509
+  },
+  "joint16_bounds": {
+    "L00_family16_lo": -0.25294613089695706,
+    "L00_family16_hi": -0.2262635286740668,
+    "L01_family16_lo": 0.09215076535755365,
+    "L01_family16_hi": 0.3457787141946219
+  },
+  "dimensions_in": [
+    3.25,
+    1.75
+  ],
+  "png_dpi": 600,
+  "rendering_note": "Actual fractional coordinates, periodic replicas, orthographic projection. H and isolated crop-boundary atoms omitted. Inferred distance connections for display only. Gas icons indicate the sign of selectivity, not adsorption poses, loading, molecular trajectories, or binding-site assignments. Guest-site distances from representative native input definitions; no energy computations. Two routes are potential switches, not time evolution."
+}

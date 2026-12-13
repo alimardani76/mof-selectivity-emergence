@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article when available, and cite the ARC-MOF database for source structures."
+title: "MOF selectivity emergence: numerical data and computational workflow"
+type: dataset
+authors:
+  - family-names: Alimardani
+    given-names: Hosein
+  - family-names: Di Bella
+    given-names: Angelo
+  - family-names: Abaei
+    given-names: Shayan
+  - family-names: Abdullah
+    given-names: Uzair
+  - family-names: Jorge
+    given-names: Miguel
+  - family-names: Asgari
+    given-names: Mehrdad
+repository-code: https://github.com/alimardani76/mof-selectivity-emergence

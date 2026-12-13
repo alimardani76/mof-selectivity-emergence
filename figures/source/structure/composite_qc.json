@@ -1,0 +1,143 @@
+{
+  "font": "Arimo",
+  "element_palette": {
+    "Co": "#168C91",
+    "O": "#F00000",
+    "N": "#3050F8",
+    "C": "#52575C",
+    "H": "#FFFFFF"
+  },
+  "source_cif_verified": true,
+  "site_count": 122,
+  "crop_and_scale": {
+    "M029_framework": {
+      "original_size_px": [
+        2100,
+        2100
+      ],
+      "foreground_bbox_px": [
+        422,
+        244,
+        1681,
+        1829
+      ],
+      "crop_box_px": [
+        404,
+        46,
+        1699,
+        2027
+      ],
+      "crop_size_px": [
+        1295,
+        1981
+      ],
+      "inches_per_A": 0.06385049330860168,
+      "scale_bar_A": 5,
+      "scale_bar_inches": 0.31925246654300843,
+      "placement_inches": [
+        0.5947968197879859,
+        3.7364999999999995,
+        1.5604063604240281,
+        2.387
+      ]
+    },
+    "M085_framework": {
+      "original_size_px": [
+        2100,
+        2100
+      ],
+      "foreground_bbox_px": [
+        406,
+        24,
+        1639,
+        1969
+      ],
+      "crop_box_px": [
+        375,
+        6,
+        1670,
+        1987
+      ],
+      "crop_size_px": [
+        1295,
+        1981
+      ],
+      "inches_per_A": 0.06385049330860168,
+      "scale_bar_A": 5,
+      "scale_bar_inches": 0.31925246654300843,
+      "placement_inches": [
+        0.5947968197879859,
+        0.6364999999999998,
+        1.5604063604240281,
+        2.387
+      ]
+    },
+    "M029_local": {
+      "original_size_px": [
+        2100,
+        1575
+      ],
+      "foreground_bbox_px": [
+        510,
+        237,
+        1461,
+        1340
+      ],
+      "crop_box_px": [
+        329,
+        115,
+        1642,
+        1461
+      ],
+      "crop_size_px": [
+        1313,
+        1346
+      ],
+      "inches_per_A": 0.26420387893954794,
+      "scale_bar_A": 1,
+      "scale_bar_inches": 0.26420387893954794,
+      "placement_inches": [
+        3.0572767459138186,
+        4.4864999999999995,
+        1.2554465081723625,
+        1.287
+      ]
+    },
+    "M085_local": {
+      "original_size_px": [
+        2100,
+        1575
+      ],
+      "foreground_bbox_px": [
+        413,
+        145,
+        1690,
+        1455
+      ],
+      "crop_box_px": [
+        395,
+        127,
+        1708,
+        1473
+      ],
+      "crop_size_px": [
+        1313,
+        1346
+      ],
+      "inches_per_A": 0.26420387893954794,
+      "scale_bar_A": 1,
+      "scale_bar_inches": 0.26420387893954794,
+      "placement_inches": [
+        3.0572767459138186,
+        1.3864999999999998,
+        1.2554465081723625,
+        1.287
+      ]
+    }
+  },
+  "figure_inches": [
+    7.9,
+    6.85
+  ],
+  "limitations": "Rerendered from the authenticated CIFs with revised element colors only. Distance-inferred contacts. E historical charging increment."
+}

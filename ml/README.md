@@ -1,0 +1,7 @@
+# Prediction and validation data
+
+`features_targets.csv` joins the exact retained cohort, 14 geometry features, three assigned-charge features, corrected targets and structural group labels. `03_DESCRIPTOR_DEFINITIONS.csv` specifies the feature order and matching subset. `03_ML_OOF.csv` is the full original 238-framework random-fold out-of-fold result; `ml_oof.csv` contains the matched random/group-exclusive predictions for topology and metal-cluster subsets. Fold membership is explicitly retained with each prediction; `ml_folds.csv` summarizes the splits. The training-fold median is the prediction baseline. The archived earlier geometry-only refit uses a different baseline convention; do not substitute it for the full random-fold feature comparison.
+
+`refit.py` reuses the archived fold assignments and fixed ExtraTrees model, median imputation and standardization. Example: `python ml/refit.py --design all --target E`. `environment.json` records the original software versions and model settings. No new hyperparameter optimization is part of this release.
+
+The grouped and matched-random E refits agreed with archived predictions to numerical precision on the release environment. The original 238-fold E refit has a maximum absolute difference of 0.006159 in the current environment. The archived OOF predictions and scores reproduce; the historical fit is not certified as bitwise reproduced.

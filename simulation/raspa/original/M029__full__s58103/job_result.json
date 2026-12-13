@@ -1,0 +1,26 @@
+{
+  "job_id": "M029__full__s58103",
+  "mof_id": "DB0-m15_o100_o150_f0_fsc",
+  "mode": "full",
+  "seed": 58103,
+  "cycles": 50000,
+  "exit_code": 0,
+  "elapsed_s": 2536.8993680477142,
+  "status": "PASS",
+  "parsed": {
+    "CO2": {
+      "kh": 0.000100771,
+      "unc": 1.258988e-06,
+      "moves": 998833,
+      "built": 993978
+    },
+    "N2": {
+      "kh": 6.26109e-06,
+      "unc": 6.289257e-08,
+      "moves": 1001167,
+      "built": 996167
+    }
+  },
+  "native_output": "output\\output_298_1e+05.s0.txt",
+  "native_output_sha256": "d83304eb1029bad5dffd0dd0ff1faf9c175cbf359c0e4e55e872ef0acbf0ea5a"
+}

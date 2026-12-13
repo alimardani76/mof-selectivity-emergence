@@ -1,0 +1,90 @@
+[
+  {
+    "replicate": 0,
+    "n": 524288,
+    "mean": 189.27463083217123,
+    "concentration_ESS": 349.2135227382856,
+    "top_0p1_percent_mass": 0.7424314448079685,
+    "maximum_weight_fraction": 0.01316613687975292,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep0.npz",
+    "sha256": "8e7db28426161beab0b5a0d7a12314549b1c278f6f389ede14f7d20263298610"
+  },
+  {
+    "replicate": 1,
+    "n": 524288,
+    "mean": 188.9804289614576,
+    "concentration_ESS": 349.8676830258951,
+    "top_0p1_percent_mass": 0.748281734860395,
+    "maximum_weight_fraction": 0.01311784213228832,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep1.npz",
+    "sha256": "64afcf1bb38cfece466e8bbe47f6b41b0ff5e83e91c5907f575ae999540bc377"
+  },
+  {
+    "replicate": 2,
+    "n": 524288,
+    "mean": 208.37969426306904,
+    "concentration_ESS": 325.93612808808825,
+    "top_0p1_percent_mass": 0.7641178295737595,
+    "maximum_weight_fraction": 0.01458371947605295,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep2.npz",
+    "sha256": "017bf9565b73c1b54aa87b96969e8f77f4491f759651e6dccf30f217b90efe9d"
+  },
+  {
+    "replicate": 3,
+    "n": 524288,
+    "mean": 191.68053591056582,
+    "concentration_ESS": 337.7569502651065,
+    "top_0p1_percent_mass": 0.7428339843819362,
+    "maximum_weight_fraction": 0.015022194307779575,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep3.npz",
+    "sha256": "f3efb6605e3a135fa6dda970633ed313b4f65f655a4de00396b9b3b57d5b3e8f"
+  },
+  {
+    "replicate": 4,
+    "n": 524288,
+    "mean": 191.94266132575342,
+    "concentration_ESS": 328.9365684007055,
+    "top_0p1_percent_mass": 0.7490555935825256,
+    "maximum_weight_fraction": 0.019129132830949715,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep4.npz",
+    "sha256": "355d1449f7786d878b5079ab8e9a6b893ae556855d2a4ec63d9b534fe2913440"
+  },
+  {
+    "replicate": 5,
+    "n": 524288,
+    "mean": 200.22278739350224,
+    "concentration_ESS": 364.419879672292,
+    "top_0p1_percent_mass": 0.7582624313612575,
+    "maximum_weight_fraction": 0.0166586521494025,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep5.npz",
+    "sha256": "0be5483743e272fd309673fa5859e852709cac72a2a4f4a2ee7dca5122ce5216"
+  },
+  {
+    "replicate": 6,
+    "n": 524288,
+    "mean": 227.34087998607077,
+    "concentration_ESS": 309.1279986226722,
+    "top_0p1_percent_mass": 0.7809095032841036,
+    "maximum_weight_fraction": 0.014372378581937779,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep6.npz",
+    "sha256": "9501bf6346ac6511533e1f4e0f794704bfce6ecfcd13f397936e7447d9192da1"
+  },
+  {
+    "replicate": 7,
+    "n": 524288,
+    "mean": 192.9707352761505,
+    "concentration_ESS": 373.38887826669657,
+    "top_0p1_percent_mass": 0.7534119794633025,
+    "maximum_weight_fraction": 0.011641362253216353,
+    "p18_is_p19_prefix": true,
+    "source": "evidence\\spatial\\results\\full_electrostatics_validation_m085_co2_final\\nested_qmc_p19_rep7.npz",
+    "sha256": "d8efb96d2b719840dbf4f50e464b63bf15c75962fbb3f5fd5a12f79d9882dc41"
+  }
+]

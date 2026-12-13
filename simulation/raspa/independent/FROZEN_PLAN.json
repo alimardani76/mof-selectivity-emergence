@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-14T13:30:39.545723+00:00",
+  "framework": "M085",
+  "mode": "full",
+  "seeds": [
+    2026111401,
+    2026111402,
+    2026111403,
+    2026111404,
+    2026111405,
+    2026111406
+  ],
+  "cycles": 50000,
+  "initialization": 0,
+  "gases": [
+    "CO2",
+    "N2"
+  ],
+  "workers": 6,
+  "threads_per_job": 1,
+  "authority": "User Phase2 bound: at most six new independent M085 full-mode seeds; no other simulations.",
+  "rationale": "Same-seed historical replay is not independent; large native CO2/full warnings and later concentrated weight arrays leave convergence insufficient.",
+  "scope": "Exactly six original two-gas full-mode jobs; no longer runs, WCA, LJ-only or other framework execution.",
+  "analysis": "Complete all six regardless of agreement. Parse with original parser; retain five native Henry blocks and running estimates. Compare original3, new6, and diagnostic combined9 using mean log KH and independent-job SE; Welch comparison is descriptive with small heavy-tail samples. Report native block uncertainties separately. Apply original SElnKH<=.05/CV<=.10 gates and native .10 warning without relaxing them. Original production streams unavailable; no proof against unseen tails. No extra jobs if inconclusive.",
+  "independence": "Distinct fresh RASPA RandomSeed values, not original58101-58103 and not same-seed replay. Separate engine initializations; no claim that labels alone prove disjoint mathematical PRNG substreams.",
+  "original_template_sha256": "9533a0ebaec39fc090cb51cbc523424e738d22c32515ae687f391f52ea8a1dd0",
+  "executable_sha256": "37ab1e47c0fddaf70a28e5c27c838cc9e4bee3a9f12a87505793f5059e32df91",
+  "runner_sha256": "9aafd1610faa2b1f1a8396a4b3d04e940f4a62b70682b021ea093dde2ef7e499"
+}

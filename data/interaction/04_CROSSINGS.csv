@@ -1,0 +1,9 @@
+﻿alias,point95_adjacent_brackets,family72_adjacent_brackets,family72_wider_sign_bounds,interpretation,all_nine_point_estimates_increasing
+M002,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M029,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M043,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M085,0.10:0.20,0.10:0.20,0.10:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M089,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M192,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M084,0.10:0.20,0.10:0.20,0.10:0.20,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True
+M171,0.10:0.20,UNRESOLVED_AT_ADJACENT_NODES,0.05:0.35,"Tested-grid sign brackets only; no interpolated, unique or minimum threshold is established",True

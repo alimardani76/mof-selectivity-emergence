@@ -1,0 +1,26 @@
+{
+  "job_id": "M085__lj_only__s58102",
+  "mof_id": "DB0-m15_o11_o30_jea",
+  "mode": "lj_only",
+  "seed": 58102,
+  "cycles": 10000,
+  "exit_code": 0,
+  "elapsed_s": 254.00368309020996,
+  "status": "PASS",
+  "parsed": {
+    "CO2": {
+      "kh": 1.089142e-05,
+      "unc": 1.074129e-07,
+      "moves": 199734,
+      "built": 199529
+    },
+    "N2": {
+      "kh": 1.452985e-06,
+      "unc": 6.960216e-09,
+      "moves": 200266,
+      "built": 200107
+    }
+  },
+  "native_output": "output\\output_298_1e+05.s0.txt",
+  "native_output_sha256": "817a028b8c7797cd7cb95ac34f6138dfe57c432835e191f746d33d6a8e42a433"
+}
