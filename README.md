@@ -14,9 +14,28 @@ python -m pip install -r requirements.txt
 python analysis/reproduce.py --root . --out generated/analysis
 python analysis/endpoint_sensitivity.py
 python figures/source/plot_interaction_figures.py
+python figures/source/plot_v48.py
 ```
 
 The first two scripts reproduce the published numerical results using archived evidence; they do not launch a new simulation campaign. The full output tables are also supplied, so the reported analyses can be inspected without fitting or simulating. Run normal Python (not `python -O`), because the verification uses assertions. See `simulation/README.md` for the representative corrected WCA replay and RASPA records; see `ml/README.md` for archived predictions, fold membership and optional refitting.
+
+## V4-8 neutral-path analysis
+
+The eight-framework, million-pose neutral-path replay is stored in `data/m12_m59/`, including gas- and seed-level cross-energies, the fixed-reference and reweighted selectivities, crossing decisions, precision gates, structural checks and provenance. The population endpoints, charged-path results and ML evidence remain unchanged. The older neutral grid in `data/derived/grid.csv` is retained as historical evidence.
+
+Regenerate Figure 7, revised Figure S5 and the new SI tables without simulations:
+
+```sh
+python figures/source/plot_v48.py
+```
+
+Outputs are written to `generated/v4_8/`. For a fresh neutral-path replay, install the dependencies in `simulation/switching/v4_8/requirements.txt` and run the pinned workflow:
+
+```sh
+python simulation/switching/v4_8/run.py --repo . --workers 8 --out generated/v4_8/replay
+```
+
+This reuses the authenticated proposal streams, not independent samples. Raw insertion traces are generated locally and are not deposited here.
 
 ## Repository map
 
@@ -27,7 +46,7 @@ The first two scripts reproduce the published numerical results using archived e
 | `simulation/` | Corrected WCA implementation and all per-job numerical records, representative WCA/RASPA inputs and outputs, switching and sensitivity source, spatial fields |
 | `analysis/` | Portable reaggregation, uncertainty, matching and transferability verification |
 | `ml/` | Exact features/targets, random and grouped OOF predictions, fold assignments, model definition and optional refit |
-| `figures/` | Final vector artwork for all six main and eleven SI figures, graphical abstract, numerical source mapping and plot-generation scripts |
+| `figures/` | Final vector artwork for all seven main and eleven SI figures, graphical abstract, numerical source mapping and plot-generation scripts |
 
 ## Authoritative quantities
 

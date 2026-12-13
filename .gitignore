@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+
+# Local V4-8 replay inputs and outputs
+simulation/switching/v4_8/inputs/
+simulation/switching/v4_8/results/

@@ -8,3 +8,7 @@
 - `python figures/source/plot_structural_figures.py` regenerates the quantitative plots for S9–S11.
 - `python figures/source/toc/draw_toc.py` regenerates the TOC from M085 coordinates and molecular definitions.
 - `python figures/source/plot_remaining.py` provides numerical regenerations for the other figures.
+
+## V4-8
+
+Run `python figures/source/plot_v48.py` from the repository root to regenerate Figure 7, revised Figure S5 and the SI numerical tables from `data/m12_m59/`. Outputs are written to `generated/v4_8/`. The archived PDFs in `published/` contain the manuscript artwork. The original population and charged-state data are unchanged.
