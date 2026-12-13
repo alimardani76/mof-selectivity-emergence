@@ -1,0 +1,1378 @@
+{
+  "MixingRule": "Lorentz-Berthelot",
+  "TruncationMethod": "shifted",
+  "TailCorrections": false,
+  "CutOffVDW": 12.0,
+  "PseudoAtoms": [
+    {
+      "name": "Co1",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Co",
+      "print_as": "Co",
+      "mass": 58.933194,
+      "charge": 1.146738569519199,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "Co2",
+      "framework": true,
+      "print_to_output": true,
+      "element": "Co",
+      "print_as": "Co",
+      "mass": 58.933194,
+      "charge": 1.1467385693459646,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O1",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4021455572627703,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O2",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4021465258994854,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O3",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4043827947201252,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O4",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4043811269406016,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O5",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.41170789853185835,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O6",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.41170842129415264,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O7",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4225733905657709,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "O8",
+      "framework": true,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.4225739259255341,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C1",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.2824103756939276,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C2",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.2824105183806577,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C3",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.3122260859191601,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C4",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.31222562064319753,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C5",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.008907774961704631,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C6",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.008909552885947566,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C7",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.0032660200921422245,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C8",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.0032653320640768087,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "N1",
+      "framework": true,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.0067,
+      "charge": -0.22738270000817484,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "N2",
+      "framework": true,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.0067,
+      "charge": -0.22738299797961714,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C9",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.01024045293386219,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C10",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.010240800028410428,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C11",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.009936146414439476,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C12",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.009935345325155465,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C13",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.00706216390195695,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C14",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.007062021959050541,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C15",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.07708832228250447,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C16",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.07708931481281446,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C17",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.07988177221740408,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C18",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.07988247220023485,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H1",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.03528165593611342,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H2",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.035281688082880125,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H3",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.03303836881871593,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H4",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.03303769361230199,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H5",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04902364363571755,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H6",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04902391064756749,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H7",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04597956894058924,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H8",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.045979823129926975,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H9",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04339206492386436,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H10",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.043391547632599274,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H11",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04660668074079125,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H12",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04660635929088725,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C19",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.015752910706391232,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C20",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.015752797257529146,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C21",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.05084169380047,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C22",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.05084115196095054,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C23",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.033133783484975185,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C24",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.03313210441298527,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C25",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.08127065646961959,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C26",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.0812684956416973,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C27",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.09087797667607721,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C28",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.09087501323285678,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C29",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.0851904445766503,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C30",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.08519036535935662,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C31",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.05924991715977327,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C32",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.059249395817012905,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C33",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.026527935420208714,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C34",
+      "framework": true,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": -0.026526805657439954,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H13",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.047972976970402766,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H14",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.047973002150848945,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H15",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.046500833708300916,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H16",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04649981828785125,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H17",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.04577007429161426,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H18",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.045770762854655984,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H19",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.05819438594273914,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H20",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.05819296534229588,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H21",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.0648161427759624,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "H22",
+      "framework": true,
+      "print_to_output": true,
+      "element": "H",
+      "print_as": "H",
+      "mass": 1.00794,
+      "charge": 0.06481732046208526,
+      "source": "ARC-MOF REPEAT + frozen UFF registry"
+    },
+    {
+      "name": "C_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "C",
+      "print_as": "C",
+      "mass": 12.0107,
+      "charge": 0.6512,
+      "source": "frozen guest model"
+    },
+    {
+      "name": "O_co2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "O",
+      "print_as": "O",
+      "mass": 15.9994,
+      "charge": -0.3256,
+      "source": "frozen guest model"
+    },
+    {
+      "name": "N_n2",
+      "framework": false,
+      "print_to_output": true,
+      "element": "N",
+      "print_as": "N",
+      "mass": 14.00674,
+      "charge": -0.405,
+      "source": "frozen guest model"
+    },
+    {
+      "name": "N_com",
+      "framework": false,
+      "print_to_output": false,
+      "element": "N",
+      "print_as": "-",
+      "mass": 0.0,
+      "charge": 0.81,
+      "source": "frozen guest model"
+    }
+  ],
+  "SelfInteractions": [
+    {
+      "name": "Co1",
+      "type": "lennard-jones",
+      "parameters": [
+        7.045073469,
+        2.5586611184990544
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "Co2",
+      "type": "lennard-jones",
+      "parameters": [
+        7.045073469,
+        2.5586611184990544
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O1",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O2",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O3",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O4",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O5",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O6",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O7",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "O8",
+      "type": "lennard-jones",
+      "parameters": [
+        30.19317201,
+        3.1181455134911875
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C1",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C2",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C3",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C4",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C5",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C6",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C7",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C8",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "N1",
+      "type": "lennard-jones",
+      "parameters": [
+        34.7221478115,
+        3.260689308393642
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "N2",
+      "type": "lennard-jones",
+      "parameters": [
+        34.7221478115,
+        3.260689308393642
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C9",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C10",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C11",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C12",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C13",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C14",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C15",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C16",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C17",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C18",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H1",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H2",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H3",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H4",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H5",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H6",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H7",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H8",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H9",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H10",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H11",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H12",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C19",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C20",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C21",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C22",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C23",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C24",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C25",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C26",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C27",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C28",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C29",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C30",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C31",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C32",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C33",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C34",
+      "type": "lennard-jones",
+      "parameters": [
+        52.8380510175,
+        3.4308509635584463
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H13",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H14",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H15",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H16",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H17",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H18",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H19",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H20",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H21",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "H22",
+      "type": "lennard-jones",
+      "parameters": [
+        22.141659474,
+        2.5711337005530197
+      ],
+      "source": "frozen UFF registry"
+    },
+    {
+      "name": "C_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        29.933,
+        2.745
+      ],
+      "source": "frozen guest model"
+    },
+    {
+      "name": "O_co2",
+      "type": "lennard-jones",
+      "parameters": [
+        85.671,
+        3.017
+      ],
+      "source": "frozen guest model"
+    },
+    {
+      "name": "N_n2",
+      "type": "lennard-jones",
+      "parameters": [
+        38.298,
+        3.306
+      ],
+      "source": "frozen guest model"
+    },
+    {
+      "name": "N_com",
+      "type": "none",
+      "parameters": [
+        0.0,
+        1.0
+      ],
+      "source": "frozen guest model"
+    }
+  ]
+}

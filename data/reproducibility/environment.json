@@ -1,0 +1,29 @@
+{
+  "baseline_data_commit": "736ac5d78ab4ddfafcaaa77f377cdcc1fce03d0c",
+  "environment_versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.2",
+    "numba": "0.61.2",
+    "gemmi": "0.7.5"
+  },
+  "native_source_release": "RASPA3 v3.0.29 tag 3fdb4a1c4ba468ebea66d1a8619404e05aa800bb",
+  "native_source_sha256": {
+    "src/foundationkit/archive.ixx": "74c9cebb7f9747676b15d51acf454677b664940f4487d794df64745329506add",
+    "src/mathkit/randomnumbers.ixx": "8f04b6d0bab88973555ee3ab93d67eb6d3504379027d7f2f6f95e6226e607fc4",
+    "src/mathkit/randomnumbers.cpp": "159576eac7f5a03aee2590530abdd8a6bde4bdc672270a7870ff0281132c894f",
+    "src/raspakit/input_reader.cpp": "e4f578cfda40b959af54f33a0cce451a0e2b9ad1dd5f4bf8aad4c0ec5b2a4471",
+    "src/raspakit/monte_carlo.cpp": "7510fb853a7a19ab33a61bd48c845ef47c1026936fe546ad48d4c27d40994e68",
+    "src/raspakit/mc_moves/mc_moves.cpp": "984ceb56cc571d1d339239709ac2cd6eabb462c6a97808d93b093b5d53e2215a",
+    "src/raspakit/properties/widom.ixx": "dc47402a0a9eb0a84974eb8c77f5ff3d778dd4230c6a53aab484f6a398a02fe4",
+    "src/raspakit/properties/widom.cpp": "e2fdc2584912fbc00496db87c67892b2755d2fadf7cab2eebd19a5fa76b20cd7",
+    "src/raspakit/properties/widom_data.cpp": "c21ab017b3a0edbf2140b76eb897643c4d6ac14ca3eb341b6a5ecf4fc8d481e2"
+  },
+  "rng": "Each native process initializes its own mt19937_64 with its explicit independent RandomSeed. Binary checkpoint seed and draw-count records were independently decoded.",
+  "native_settings_source": "Exact six-run follow-up deck family, changed RandomSeed field only. Histories and artifacts separately labelled.",
+  "methods": {
+    "accessibility": "Full-state CO2 only. Site exclusions at mixed sigma and 0.95 sigma. Two nested graph lattices, saved exact pose weights, separate grid normalization and nested continuous pose integration.",
+    "chemistry": "Conservative periodic motif matching with contact-window perturbations, independent connected sphere geometry.",
+    "historical_records": "Hash-authenticated original native outputs, surviving original extension decks, targeted local archive inventory."
+  }
+}

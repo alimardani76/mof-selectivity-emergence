@@ -1,0 +1,3 @@
+# Orientation-resolved molecular accessibility
+
+`accessibility.py` provides the periodic translation/rotation graph, collision tests and full-weight classification workflow. Replay requires the original authenticated CO2 pose/energy arrays, JSON metadata and Henry normalization factors. Set `MOF_REPLAY_ROOT`, `MOF_REPOSITORY`, `MOF_SWITCHING_ARCHIVE` and `MOF_HENRY_NORMALIZATION` to those inputs; use a separate `MOF_ACCESSIBILITY_OUTPUT`. The deposited seed-level classified weights and graph diagnostics in `data/molecular_accessibility/` reproduce the reported threshold and grid comparisons without raw arrays. Neither hard steric threshold is an experimental accessibility or diffusion measurement.

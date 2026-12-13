@@ -1,0 +1,242 @@
+[
+  {
+    "alias": "M029",
+    "seed": 58101,
+    "n": 1000000,
+    "pose_sha256": "0ab5131fe28bd7e00cbfcce6b7a2d26a8cb7ceed16ded52b16681112cc19c27c",
+    "force_field_sha256": "ff8c2fd16d0a7b1d7a0e58d0815dd830bb6166d8f82a6acd4c580094c8a49420",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "fd6e2b246591bb123f215ed8d44a0691d4ac912427ace4112d7e0d908c337b90",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M029",
+    "seed": 58102,
+    "n": 1000000,
+    "pose_sha256": "e628efc805e7b8efa062fc95b35273d3514ae08fde95744dd165bd8cefafa20f",
+    "force_field_sha256": "ff8c2fd16d0a7b1d7a0e58d0815dd830bb6166d8f82a6acd4c580094c8a49420",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "a8b8eb235fbf8bdd43fb1097300dfd7a0ae03ac59bfabe63c8173b56c4e4e572",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M029",
+    "seed": 58103,
+    "n": 1000000,
+    "pose_sha256": "1e59dc34016bd2b758b76a457360a34da6a85a109c124fd0d41d5fc4e777f10f",
+    "force_field_sha256": "ff8c2fd16d0a7b1d7a0e58d0815dd830bb6166d8f82a6acd4c580094c8a49420",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "5ac9fb0372ed4b842462689ca52d013e08719c2ad6437017e62ba3208b08a9e7",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M084",
+    "seed": 58101,
+    "n": 1000000,
+    "pose_sha256": "7815cae36cd40f3e5ccae548d4e4a0038f01e317cc7cbd10f25eeaecbf630934",
+    "force_field_sha256": "c3245b5df008e6eefef28924e118c541dc7e72c3bdf187f6dae06a885ceaba34",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "8ed76a4c6b12be3f63fe10e6b4aab40df973d84dc60d96016f13a32e3201e81a",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M084",
+    "seed": 58102,
+    "n": 1000000,
+    "pose_sha256": "6f7e6766a2c8b34455bb0d91a62a27611ed5c54094afb24e1d5fb25a6df02109",
+    "force_field_sha256": "c3245b5df008e6eefef28924e118c541dc7e72c3bdf187f6dae06a885ceaba34",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "f0259bb7df8c579f96c92af81598a3ae05aaddb152c247ca159a84e6b53fd678",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M084",
+    "seed": 58103,
+    "n": 1000000,
+    "pose_sha256": "a56d0740d812181faae73d9e710fcb0fe51d444f241cebedc2e2fbb4994f70a4",
+    "force_field_sha256": "c3245b5df008e6eefef28924e118c541dc7e72c3bdf187f6dae06a885ceaba34",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "1f93a3639a716211845f66745713c45fee83dbd77d43fae936e9e1fe0e331da2",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M085",
+    "seed": 58101,
+    "n": 1000000,
+    "pose_sha256": "59b6a775e18092b4601e49550b3ae3e3b06ff0cdacd323fbfccce0187f8dbeee",
+    "force_field_sha256": "ab0fc7b288da2d3f7b7b21ba8be50d61092f3f8720fd8ef81d723bec61c813d6",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "b7a292a6c96978b75d29de71a8b3efb52807b77deb488f56e707afabb062cace",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M085",
+    "seed": 58102,
+    "n": 1000000,
+    "pose_sha256": "b5b6a1a45dfbdf6b3313992cd80840227b94e3389baac6645e1e65d1f1ed10b6",
+    "force_field_sha256": "ab0fc7b288da2d3f7b7b21ba8be50d61092f3f8720fd8ef81d723bec61c813d6",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "1abdc9e9e7cf626a2010fccce0253b313e5a86e012f6af1d81db1d69b518de21",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M085",
+    "seed": 58103,
+    "n": 1000000,
+    "pose_sha256": "d461e8e2b5ffdb76e455f7f9cd456ce3976879cc3df9fbcd374d97f458ef3ee6",
+    "force_field_sha256": "ab0fc7b288da2d3f7b7b21ba8be50d61092f3f8720fd8ef81d723bec61c813d6",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "30d15adcd3b38e143f06df4dc846bc37983193dd75063163972569da1a8f042c",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M089",
+    "seed": 58101,
+    "n": 1000000,
+    "pose_sha256": "18033637da20ee08aaa73bae7934fb88b4a038cca61f872adf6b9f20a7b4d9ce",
+    "force_field_sha256": "97807d6099896cf0f7472b8b037bb95d3a12fcdef98c1f6fd6e7201fcb859536",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "d920619c4f635aa43b31ca6a809460926586c92378052648e55200e23277859e",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M089",
+    "seed": 58102,
+    "n": 1000000,
+    "pose_sha256": "4a5f63a0d190a1788a7286c4f9f69809e5738b277d60cfba354e4d9e6c60f2b8",
+    "force_field_sha256": "97807d6099896cf0f7472b8b037bb95d3a12fcdef98c1f6fd6e7201fcb859536",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "86e3e50415f80a96926082a939d010f9b28bae55648ca9c9ee625dc82768b7e7",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M089",
+    "seed": 58103,
+    "n": 1000000,
+    "pose_sha256": "4897b078d5d4cc8288799da74b41ac6681f5562ebd89a8d34334f40be2f58217",
+    "force_field_sha256": "97807d6099896cf0f7472b8b037bb95d3a12fcdef98c1f6fd6e7201fcb859536",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "b3486c229cc227324078f8d067fbd9070a0e7bdcc48594da834af90e433918d6",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M171",
+    "seed": 58101,
+    "n": 1000000,
+    "pose_sha256": "1f6909a1dafd192dccb0c901b24b7e16069e741404ff9fa2a5b3ccc929643757",
+    "force_field_sha256": "aec0ac780d080e4246cc72f780810e025830580ef9c3834a1c294e80c08c907f",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "b831113ea7da37a2ec99e8b9f95c196d4e7115d4f84bcc5f8f75a6e3d15bd7c3",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M171",
+    "seed": 58102,
+    "n": 1000000,
+    "pose_sha256": "fa8d24fe0c3ee7b09bb26e5cdc94f17db0a04d3ef44b42ec42fc54be14b50aae",
+    "force_field_sha256": "aec0ac780d080e4246cc72f780810e025830580ef9c3834a1c294e80c08c907f",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "791eaa5bdb4945166f12794f735d139b7bd9192bf4aade307aea27553d35d5f1",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  },
+  {
+    "alias": "M171",
+    "seed": 58103,
+    "n": 1000000,
+    "pose_sha256": "b6fd9e77421d7d96e9a054803152b68e669fc3a9f2abb7df73bf389cbae2cc50",
+    "force_field_sha256": "aec0ac780d080e4246cc72f780810e025830580ef9c3834a1c294e80c08c907f",
+    "source_sha256": "86c86a344f66660bee40102d28af388769568c372423869ddc77a5fd4926843a",
+    "RASPALIB": "3.0.29",
+    "native_adapter_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59",
+    "sha256": "37603905d073686fdb3a15a000d975b37038c4a5091301b58a4314367c5ea745",
+    "column": "U_Coulomb / kBT",
+    "gas_order": [
+      "CO2",
+      "N2"
+    ]
+  }
+]

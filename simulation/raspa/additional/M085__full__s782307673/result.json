@@ -1,0 +1,27 @@
+{
+  "alias": "M085",
+  "mode": "full",
+  "seed": 782307673,
+  "stage": "production",
+  "engine": "RASPA3",
+  "exit_code": 0,
+  "elapsed_seconds": 4315.128852367401,
+  "folder": "simulation/raspa/additional/M085__full__s782307673",
+  "status": "PASS_EXECUTION_AND_PARSING",
+  "parsed": {
+    "CO2": {
+      "kh": 7.650735e-05,
+      "unc": 1.684842e-05,
+      "moves": 1000095,
+      "built": 999084
+    },
+    "N2": {
+      "kh": 1.570366e-06,
+      "unc": 9.696984e-08,
+      "moves": 999905,
+      "built": 999162
+    }
+  },
+  "native_output": "simulation/raspa/additional/M085__full__s782307673/output/output_298_1e+05.s0.txt.gz",
+  "native_output_sha256": "56d2b394a0ae3144c5b0c237e499e9249d34cb7d32e1b6ddefdcc70c21ba3563"
+}

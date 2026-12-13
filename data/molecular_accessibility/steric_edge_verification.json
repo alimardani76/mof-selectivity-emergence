@@ -1,0 +1,7 @@
+{
+  "translation_midpoint_overlap_rejected": true,
+  "rotation_interior_overlap_rejected": true,
+  "axis_head_tail_invariance": true,
+  "empty_periodic_winding_abc": true,
+  "orientation_vertices_nested": true
+}

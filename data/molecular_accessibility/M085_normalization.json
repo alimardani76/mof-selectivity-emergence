@@ -1,0 +1,74 @@
+{
+  "field": "simulation/spatial/M085_CO2_full_0.75A_32768orient",
+  "field_sha256": "f2dcfe5cbd577e3dd2e942ff67b0e6b9afdeac3aff6daeed11cb146cde65cbeb",
+  "archive_lnB": 5.270818576547628,
+  "archive_KH": 7.847033542212198e-05,
+  "seed_mean_lnB": 5.302788278018274,
+  "lnB_SE": 0.023595675496088733,
+  "difference": 0.03196970147064615,
+  "matched_within_pointwise_halfwidth": true,
+  "prefactor_mol_kg_Pa_per_B": 4.0329058757675174e-07,
+  "cif": "structures/original_CIFs/DB0-m15_o11_o30_jea_repeat.cif",
+  "native_records": [
+    {
+      "alias": "M085",
+      "seed": 58101,
+      "status": "COMPLETE",
+      "native_backend_version": "3.0.29",
+      "columns": [
+        "U_LJ_over_kBT",
+        "U_Coulomb_over_kBT"
+      ],
+      "gas_order": [
+        "CO2",
+        "N2"
+      ],
+      "attempts_per_gas": 1000000,
+      "native_reduced_sha256": "8a893998a535864eb869eb731455ba6b28c59cc46c23e854f8c8f8d794b45a8c",
+      "pose_sha256": "59b6a775e18092b4601e49550b3ae3e3b06ff0cdacd323fbfccce0187f8dbeee",
+      "elapsed_seconds": 976.1417059898376,
+      "complete_utc": "2026-11-14T16:34:44.038963+00:00",
+      "backend_source_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59"
+    },
+    {
+      "alias": "M085",
+      "seed": 58102,
+      "status": "COMPLETE",
+      "native_backend_version": "3.0.29",
+      "columns": [
+        "U_LJ_over_kBT",
+        "U_Coulomb_over_kBT"
+      ],
+      "gas_order": [
+        "CO2",
+        "N2"
+      ],
+      "attempts_per_gas": 1000000,
+      "native_reduced_sha256": "99516c749d282e4dc94b47816dce2ff8a8fdf81b47a0c964c95c3364419694cc",
+      "pose_sha256": "b5b6a1a45dfbdf6b3313992cd80840227b94e3389baac6645e1e65d1f1ed10b6",
+      "elapsed_seconds": 976.8103742599487,
+      "complete_utc": "2026-11-14T16:34:43.211903+00:00",
+      "backend_source_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59"
+    },
+    {
+      "alias": "M085",
+      "seed": 58103,
+      "status": "COMPLETE",
+      "native_backend_version": "3.0.29",
+      "columns": [
+        "U_LJ_over_kBT",
+        "U_Coulomb_over_kBT"
+      ],
+      "gas_order": [
+        "CO2",
+        "N2"
+      ],
+      "attempts_per_gas": 1000000,
+      "native_reduced_sha256": "5811f228a1a20dd976a7bb86b884592046fa5b018db35233be7bec9870d850ce",
+      "pose_sha256": "d461e8e2b5ffdb76e455f7f9cd456ce3976879cc3df9fbcd374d97f458ef3ee6",
+      "elapsed_seconds": 977.7729589939117,
+      "complete_utc": "2026-11-14T16:34:45.668213+00:00",
+      "backend_source_sha256": "be398e4c9d8423250d427f4c56b59895552dfa4c2fd1df7daa8de66835b3aa59"
+    }
+  ]
+}

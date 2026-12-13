@@ -1,0 +1,24 @@
+{
+  "native_completed_seeds": [
+    419934037,
+    782307673,
+    1638369947
+  ],
+  "required_seeds": [
+    419934037,
+    782307673,
+    1638369947
+  ],
+  "archived_original_and_followup_kept_as_separate_cohorts": true,
+  "native_per_insertion_ESS": "Unavailable in native output. The archived accumulator stores block aggregates.",
+  "native_largest_weight": "Unavailable in native output. No validated same-estimator pose logging path is archived.",
+  "half_note": "The binary accumulators give a native near-half split at 25,001 versus 24,999 cycles in native_prefix_diagnostics.csv. The separate five-block diagnostic also compares the first and last 40% of cycles.",
+  "precision": "Primary CV(KH) <=0.10 and SE(mean ln KH) <=0.05, 10% relative native 95% halfwidth warning; retain tail qualification independently.",
+  "comparison": "Folds are ratios of electrostatic enhancement factors, computed from unchanged native LJ references.",
+  "sources": {
+    "analyze_existing.py": "bdc1147e236430e6119655d4ea400cde1812d0be0a1e398b30e6bfcaef3c980e",
+    "finish_phase2.py": "0ea022ed3204fedd1c2288ead3e2ce86d94cc10ae7c15754b876d6f6ffc8ff08",
+    "report_replay.py": "da3f6ebf316903f40e3ca8416a213adca589b1811a851db8d0962027a5a69aa4",
+    "raspa_widom.cpp": "e2fdc2584912fbc00496db87c67892b2755d2fadf7cab2eebd19a5fa76b20cd7"
+  }
+}

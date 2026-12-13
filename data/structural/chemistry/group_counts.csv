@@ -1,0 +1,37 @@
+group,metric,n,present,absent,unknown,evidence
+upper24,coordinating_carboxylate,24,22,2,0,Stable periodic molecular graph across cutoffs.
+upper24,pendant_carboxylic_acid,24,1,22,1,Stable periodic molecular graph across cutoffs.
+upper24,pyridyl,24,6,17,1,Stable periodic molecular graph across cutoffs.
+upper24,diazine_ring,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,azole_ring,24,2,21,1,Stable periodic molecular graph across cutoffs.
+upper24,terminal_methyl,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,alkoxy,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,ether,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,phenolic_hydroxyl,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,primary_amine,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,aryl_halide,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,nitrile,24,0,23,1,Stable periodic molecular graph across cutoffs.
+upper24,Co2_tetracarboxylate_paddlewheel,24,21,2,1,Chemically resolved periodic metal motif.
+upper24,Ni_mononuclear_square_planar_N4_azole_donors,24,2,21,1,Chemically resolved periodic metal motif.
+upper24,metal_probe_connected_sites_coarse,24,8,16,0,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+upper24,metal_probe_connected_sites_fine,24,9,15,0,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+upper24,vacant_axial_probe_connected_sites_coarse,24,7,14,3,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+upper24,vacant_axial_probe_connected_sites_fine,24,8,13,3,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+remaining214,coordinating_carboxylate,214,188,26,0,Stable periodic molecular graph across cutoffs.
+remaining214,pendant_carboxylic_acid,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,pyridyl,214,101,113,0,Stable periodic molecular graph across cutoffs.
+remaining214,diazine_ring,214,45,169,0,Stable periodic molecular graph across cutoffs.
+remaining214,azole_ring,214,38,176,0,Stable periodic molecular graph across cutoffs.
+remaining214,terminal_methyl,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,alkoxy,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,ether,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,phenolic_hydroxyl,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,primary_amine,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,aryl_halide,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,nitrile,214,0,214,0,Stable periodic molecular graph across cutoffs.
+remaining214,Co2_tetracarboxylate_paddlewheel,214,188,20,6,Chemically resolved periodic metal motif.
+remaining214,Ni_mononuclear_square_planar_N4_azole_donors,214,20,188,6,Chemically resolved periodic metal motif.
+remaining214,metal_probe_connected_sites_coarse,214,26,188,0,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+remaining214,metal_probe_connected_sites_fine,214,35,179,0,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+remaining214,vacant_axial_probe_connected_sites_coarse,214,22,166,26,Geometric sphere test at sampled resolution; no claim of actual adsorption.
+remaining214,vacant_axial_probe_connected_sites_fine,214,22,166,26,Geometric sphere test at sampled resolution; no claim of actual adsorption.

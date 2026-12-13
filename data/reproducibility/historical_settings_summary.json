@@ -1,0 +1,29 @@
+{
+  "published_native_jobs": 1480,
+  "authenticated_native_outputs": 1480,
+  "missing_outputs": 0,
+  "by_package": {
+    "base": 1431,
+    "extension1": 34,
+    "extension2": 15
+  },
+  "archived_seed_decks": 49,
+  "replication_authenticated_from_lengths": 1480,
+  "full_jobs": 740,
+  "ewald_precision_counts": {
+    "1e-06": 740
+  },
+  "explicit_deck_masks": 0,
+  "report_mask_lines": 1480,
+  "reports_zero_blocking_pockets_for_both_guests": 1480,
+  "existing_comparability_sha256": "d7a9527f1961a2b0b408f301af50c184f0ec931ac9762bab7ce54f0c8915173c",
+  "guest_model_cases": [
+    "M002",
+    "M029",
+    "M043",
+    "M084",
+    "M085",
+    "M171"
+  ],
+  "note": "Input and stdout evidence are separate. Missing explicit mask keys cannot authenticate a historical mask or all engine defaults."
+}

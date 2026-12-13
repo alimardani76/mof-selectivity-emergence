@@ -1,0 +1,192 @@
+{
+  "executable_sha256": "37ab1e47c0fddaf70a28e5c27c838cc9e4bee3a9f12a87505793f5059e32df91",
+  "version": "RASPA3 3.0.29 h82e5c02_0",
+  "runner_sha256": "9aafd1610faa2b1f1a8396a4b3d04e940f4a62b70682b021ea093dde2ef7e499",
+  "workers": 3,
+  "threads_per_worker": 1,
+  "seed_check": "Three distinct 32-bit positive seeds excluded from original and six-run records",
+  "reference_decks": {
+    "simulation/raspa/independent/production/M085__full__s2026111401/simulation.json": "b6a3c0c8e8c8f390e0a2272686710616611d6b4bfe29f9b39c54bfab082f9130",
+    "simulation/raspa/independent/production/M085__full__s2026111402/simulation.json": "86f82616cf969a55861fac6db94def76a8f105151d18017ae73452b292f09c54",
+    "simulation/raspa/independent/production/M085__full__s2026111403/simulation.json": "4c1b8042a981c9765da248179d9e0e854a5e6874cfc957f8916c23ec776cb79d",
+    "simulation/raspa/independent/production/M085__full__s2026111404/simulation.json": "380a03f5f1145b0a9cad285e13c23541f8715a5c2e204bf4c6950270f69a7ca6",
+    "simulation/raspa/independent/production/M085__full__s2026111405/simulation.json": "906d7f569b99ed26fea56d46987deff5af53b5327c74fa3d7d4b962dad721fbe",
+    "simulation/raspa/independent/production/M085__full__s2026111406/simulation.json": "7c331d4027cefe2a0a04b5a1dbb9d02da4800ac93df2e291a2cc3ff88319457b"
+  },
+  "jobs": [
+    {
+      "engine": "RASPA3",
+      "alias": "M085",
+      "mode": "full",
+      "stage": "production",
+      "seed": 1638369947,
+      "cycles": 50000,
+      "gases": [
+        "CO2",
+        "N2"
+      ],
+      "command": [
+        "raspa3"
+      ],
+      "folder": "simulation/raspa/additional/M085__full__s1638369947",
+      "inputs": [
+        {
+          "file": "simulation/raspa/additional/M085__full__s1638369947/force_field.json",
+          "sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/force_field.json",
+          "source_sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s1638369947/CO2.json",
+          "sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/CO2.json",
+          "source_sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s1638369947/N2.json",
+          "sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/N2.json",
+          "source_sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s1638369947/DB0-m15_o11_o30_jea_repeat.cif",
+          "sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/DB0-m15_o11_o30_jea_repeat.cif",
+          "source_sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s1638369947/simulation.json",
+          "sha256": "8021fb84daf0fef8c5e19d96ed5c4b944507fc2b546499b2e244cab7be964889",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/simulation.json",
+          "source_sha256": "b6a3c0c8e8c8f390e0a2272686710616611d6b4bfe29f9b39c54bfab082f9130",
+          "input_kind": "EXACT_EXECUTED_DECK_EXCEPT_RANDOM_SEED"
+        }
+      ],
+      "runtime_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      }
+    },
+    {
+      "engine": "RASPA3",
+      "alias": "M085",
+      "mode": "full",
+      "stage": "production",
+      "seed": 782307673,
+      "cycles": 50000,
+      "gases": [
+        "CO2",
+        "N2"
+      ],
+      "command": [
+        "raspa3"
+      ],
+      "folder": "simulation/raspa/additional/M085__full__s782307673",
+      "inputs": [
+        {
+          "file": "simulation/raspa/additional/M085__full__s782307673/force_field.json",
+          "sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/force_field.json",
+          "source_sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s782307673/CO2.json",
+          "sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/CO2.json",
+          "source_sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s782307673/N2.json",
+          "sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/N2.json",
+          "source_sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s782307673/DB0-m15_o11_o30_jea_repeat.cif",
+          "sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/DB0-m15_o11_o30_jea_repeat.cif",
+          "source_sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s782307673/simulation.json",
+          "sha256": "e03ae827c277d0ef3a9feed3df7931d51d1f03919984b836eb06d37c73d938f5",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/simulation.json",
+          "source_sha256": "b6a3c0c8e8c8f390e0a2272686710616611d6b4bfe29f9b39c54bfab082f9130",
+          "input_kind": "EXACT_EXECUTED_DECK_EXCEPT_RANDOM_SEED"
+        }
+      ],
+      "runtime_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      }
+    },
+    {
+      "engine": "RASPA3",
+      "alias": "M085",
+      "mode": "full",
+      "stage": "production",
+      "seed": 419934037,
+      "cycles": 50000,
+      "gases": [
+        "CO2",
+        "N2"
+      ],
+      "command": [
+        "raspa3"
+      ],
+      "folder": "simulation/raspa/additional/M085__full__s419934037",
+      "inputs": [
+        {
+          "file": "simulation/raspa/additional/M085__full__s419934037/force_field.json",
+          "sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/force_field.json",
+          "source_sha256": "3451cfcce3587b2c0e1a9e45702c6e51b4571b06068296a0779fb89ebe9322ba",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s419934037/CO2.json",
+          "sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/CO2.json",
+          "source_sha256": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s419934037/N2.json",
+          "sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/N2.json",
+          "source_sha256": "20ad2605f1419b38a023d648b9a98f6afd218aa9281cf821a7ab0e18e8ab279b",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s419934037/DB0-m15_o11_o30_jea_repeat.cif",
+          "sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/DB0-m15_o11_o30_jea_repeat.cif",
+          "source_sha256": "43928a696963cd61920f5bdfed46f9661e89bce843890a01a556fee91aaa75ea",
+          "input_kind": "EXACT_EXECUTED_MODEL"
+        },
+        {
+          "file": "simulation/raspa/additional/M085__full__s419934037/simulation.json",
+          "sha256": "3495af77c51e32712c89a0626bd5d9d000c9f3978a2035b8b4865344d4da53a7",
+          "source": "simulation/raspa/independent/production/M085__full__s2026111401/simulation.json",
+          "source_sha256": "b6a3c0c8e8c8f390e0a2272686710616611d6b4bfe29f9b39c54bfab082f9130",
+          "input_kind": "EXACT_EXECUTED_DECK_EXCEPT_RANDOM_SEED"
+        }
+      ],
+      "runtime_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      }
+    }
+  ]
+}

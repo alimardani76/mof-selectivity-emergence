@@ -1,0 +1,24 @@
+{
+  "model": "Wilmer et al. extended charge equilibration (periodic EQeq)",
+  "paper": "https://doi.org/10.1021/jz3008485",
+  "implementation_reference": "https://github.com/danieleongari/EQeq/tree/6490320942fde98ad92a2d5f679887e3480051f5",
+  "selection_basis": "MOF-specific published periodic method with REPEAT benchmarks, independent of the ARC-MOF REPEAT fitting and covering Co/Ni; no selectivity used for selection",
+  "parameters": {
+    "lambda": 1.2,
+    "k_eV_A": 14.4,
+    "H_EA_eV": -2.0,
+    "H_IP_eV": 13.598,
+    "charge_centers": "upstream table, Co and Ni centered at +2"
+  },
+  "limits": {
+    "charge_sum_e": 1e-10,
+    "equivalent_representation_e": 1e-08,
+    "converged_sums_and_ewald_split_e": 1e-08,
+    "KKT_eV": 1e-09,
+    "reference_rounded_e": 1e-12
+  },
+  "source_data_sha256": {
+    "data\\chargecenters.dat": "53db323b5f06051c5e8aeefcfc487893d5616483ce951927c464741cecb54a98",
+    "data\\ionizationdata.dat": "15a7a0ba651a48f0d46218d0415536936536dffdcd59d08be896bfb082f1b853"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "alias": "M029",
+  "coarse_field_mean_B": 284.4988055157539,
+  "calibrated_to_archive_ratios": [
+    0.9999866061235037,
+    0.9999837060431133,
+    0.9999852092145834
+  ],
+  "top31_exact_fraction": 0.5269849705071746,
+  "n_remainder_PPS": 16,
+  "max_abs_node_log_difference": 0.0007388834862496196,
+  "passed": true,
+  "comparison": "Weighted stratified reproduction of coarse field, one-percent aggregate gate; does not eliminate spatial quadrature bias.",
+  "native_provenance": {
+    "mof": "M029",
+    "gas": "CO2",
+    "mode": "full",
+    "temperature_K": 298.0,
+    "replication": [
+      2,
+      2,
+      4
+    ],
+    "cell_rows_A": [
+      [
+        24.450748,
+        0.0,
+        0.0
+      ],
+      [
+        1.6296404347777009e-15,
+        26.614048,
+        0.0
+      ],
+      [
+        4.446322928070283,
+        1.4451739124937785e-15,
+        27.693131307992825
+      ]
+    ],
+    "volume_A3": 18020.844963976688,
+    "cutoff_vdw_A": 12.0,
+    "cutoff_coulomb_A": 12.070780567039094,
+    "framework_atoms": 1088,
+    "files": {
+      "repo\\docs\\model_provenance\\full_force_field_reference.json": "85bf1ba1dafe2b8614665d57ec0258cc9f01640f9d11e734adb44f3633851b91",
+      "evidence\\raspa\\base\\templates\\M029\\full\\simulation_base.json": "64779666b4dfe5b2d3648088e854aa772327a91b72ffa47885d684d630341fc6",
+      "repo\\docs\\model_provenance\\CO2.json": "4cbcdc27af2b78f802849634c76248e88ddc5fe8bdf0afcd94e85c5bb96ded9d",
+      "evidence\\structures\\DB0-m15_o100_o150_f0_fsc_repeat.cif": "783d37c49164f607f5e2ecd12bd69bca63ed71e4ce95072b9db2dbb56e176cd6"
+    }
+  },
+  "seeds": [
+    176392,
+    841903
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "shape": [
+    34,
+    36,
+    20
+  ],
+  "orientations": 321,
+  "orientation_edge_angle_max_deg": 9.444275515675166,
+  "rotation_edges": 1646597,
+  "translation_edges": 1531881,
+  "admissible_nodes": 589021,
+  "winding_components": 1,
+  "components": 44,
+  "scale": 1.0,
+  "guest_CO_A": 1.149
+}

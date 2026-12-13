@@ -1,0 +1,38 @@
+[
+  {
+    "alias": "M201",
+    "mof_id": "DB0-m15_o157_o118_fsc_0.142857142857_COOH",
+    "carbon": "C27",
+    "oxygens": [
+      "O9",
+      "O10"
+    ],
+    "CO_distances_A": {
+      "O9": 1.218935753588576,
+      "O10": 1.3459947937321746
+    },
+    "OH_distances_A": {
+      "H13": 0.9660018531400414
+    },
+    "O_metal_donors": 0,
+    "cif_sha256": "41631861442fde94bb05fed1deb979b90619cacba892b5db9e092416da31315f"
+  },
+  {
+    "alias": "M201",
+    "mof_id": "DB0-m15_o157_o118_fsc_0.142857142857_COOH",
+    "carbon": "C28",
+    "oxygens": [
+      "O11",
+      "O12"
+    ],
+    "CO_distances_A": {
+      "O11": 1.2188877460461995,
+      "O12": 1.3459977196255601
+    },
+    "OH_distances_A": {
+      "H14": 0.9659971677985002
+    },
+    "O_metal_donors": 0,
+    "cif_sha256": "41631861442fde94bb05fed1deb979b90619cacba892b5db9e092416da31315f"
+  }
+]

@@ -1,0 +1,6 @@
+alias,L00_sign,repeat_charge_first_sign,eqeq_charge_first_sign,verdict,original_full_precision_pass,EQeq_full_precision_pass,baseline_full_tail_unresolved
+M029,N2,N2,N2,retained,True,True,False
+M084,N2,CO2,CO2,retained,False,False,False
+M085,N2,CO2,CO2,retained,True,False,True
+M089,N2,unresolved,N2,unresolved,True,True,False
+M171,N2,N2,N2,retained,True,True,False
